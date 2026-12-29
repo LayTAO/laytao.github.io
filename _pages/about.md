@@ -104,13 +104,15 @@ Qian Qu, Xiangying Dang, Heng Xia, **Lei Tao**
 - **M.Phil. student**, The Hong Kong University of Science and Technology (Guangzhou), **2026.09–present**.
 - **B.E. in Software Engineering**, Xuzhou University of Technology (overall ranking: 1/65), **2022.09–2026.06**.
 
-<span class="anchor" id="talks"></span>
+<span class="anchor" id="rewards"></span>
 
-# 🎙 Selected Talks
+# 🏆 Rewards
 
-- **2025.01** — *When UAV Meets LLMs: Intelligent Airborne Computing*, HKUST (Guangzhou), Guangzhou, China.
-- **2024.07** — *Research on Solution Algorithms for Mutation Testing Data Generation*, online academic sharing. [[Video]](https://b23.tv/lDVFSfv)
-- **2024.07** — *Introduction to Mutation Testing and Research Directions*, online academic sharing. [[Video]](https://b23.tv/YMqnkZq)
+- **2024** — **Grand Prize**, Huashu Cup International Mathematical Contest in Modeling.
+- **2024** — **First Prize**, Asia-Pacific Mathematical Contest in Modeling (APMCM).
+- **2024** — **First Prize**, May Day Mathematical Contest in Modeling.
+- **2024** — **Second Prize**, Mathematical Contest in Modeling (MCM).
+- **2023** — **First Prize**, May Day Mathematical Contest in Modeling.
 
 <span class="anchor" id="experience"></span>
 
