@@ -108,7 +108,7 @@ Qian Qu, Xiangying Dang, Heng Xia, **Lei Tao**
 
 # 🏆 Rewards
 
-- **2024** — **Grand Prize**, Huashu Cup International Mathematical Contest in Modeling.
+- **2024 — Outstanding (Top 5%)**, Huashu Cup International Mathematical Contest in Modeling.
 - **2024** — **First Prize**, Asia-Pacific Mathematical Contest in Modeling (APMCM).
 - **2024** — **First Prize**, May Day Mathematical Contest in Modeling.
 - **2024** — **Second Prize**, Mathematical Contest in Modeling (MCM).
